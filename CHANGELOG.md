@@ -1,3 +1,10 @@
+## [1.26.18](https://github.com/pengx17/logseq-dev-theme/compare/v1.26.17...v1.26.18) (2026-12-12)
+
+
+### Bug Fixes
+
+* set color for popover and scrollbar in dark mode ([#112](https://github.com/pengx17/logseq-dev-theme/issues/112)) ([d428555](https://github.com/pengx17/logseq-dev-theme/commit/d428555572dd3a6c5518bfe7b8eb56298c0f231b)), closes [#111](https://github.com/pengx17/logseq-dev-theme/issues/111)
+
 ## [1.26.17](https://github.com/pengx17/logseq-dev-theme/compare/v1.26.16...v1.26.17) (2023-05-13)
 
 

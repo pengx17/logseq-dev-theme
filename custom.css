@@ -1059,12 +1059,6 @@ progress::-webkit-progress-value {
   --ct-checkbox-color: var(--ls-active-primary-color);
 }
 
-/* Search box */
-html[data-theme=dark][data-color=logseq] .form-input {
-  background-color: var(--color-level-1);
-  border-color: var(--ls-primary-background-color);
-}
-
 /* Markers */
 .form-checkbox,
 .form-checkbox:focus {
@@ -1225,9 +1219,6 @@ html[data-theme=dark] {
   --ct-header-bg-color: #272c35ee;
   --ls-selection-color: #000;
   --ls-block-highlight-color: #32445a;
-  --popover: 219 15% 18%;
-  --border: 180 7% 19%;
-  scrollbar-color: rgba(255, 255, 255, 0.2) var(--ls-primary-background-color);
 }
 
 .dark-theme .image-resize {
@@ -1281,28 +1272,3 @@ html[data-theme=white] {
 :root {
   --ls-block-bullet-threading-width: 2px;
 }
-
-/* PDF viewer */
-.extensions__pdf-settings-item.theme-picker>button.dark {
-    background-color: var(--ls-primary-background-color);
-}
-.extensions__pdf-container {
-  background-color: transparent;
-
-  &[data-theme=dark] {
-    background-color: #262E37; /* not sure how to do this without hardcoding */ 
-
-    .textLayer {
-      background-color: var(--ls-primary-background-color);
-      opacity: 1;
-      /* mix-blend-mode: multiply; */
-    }
-
-    .extensions__pdf-hls-text-region {
-      mix-blend-mode: normal;
-      opacity: .4;
-    }
-
-  }
-}
-
